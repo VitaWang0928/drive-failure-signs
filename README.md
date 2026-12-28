@@ -39,7 +39,7 @@
 
 ## 自己跑一次
 
-在 Kaggle 匯入 Notebook，打開 Internet，按 Run All。程式會自動下載約 4.6 GB 的公開資料。使用 Python、pandas、PyArrow、LightGBM、SciPy、Matplotlib。
+在 Kaggle 匯入 Notebook，打開 Internet，按 Run All。程式會自動下載約 4.4 GB 的公開資料。使用 Python、pandas、PyArrow、LightGBM、SciPy、Matplotlib。
 
 ## 研究限制
 
