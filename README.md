@@ -47,11 +47,6 @@
 - 「故障」是指被換下或不再出現，不一定是機械損壞
 - 只是一家公司的機房，不能直接套用到家用電腦或 NAS
 
-## 製作分工
-
-- **王巧宇**：選擇題目、在 Kaggle 執行分析、確認與理解結果
-- **AI 助理（Claude）**：協助設計分析方法、撰寫程式、製作圖表、報告、簡報與影片
-
 ## 資料來源
 
 [Backblaze Drive Stats](https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data)，2025 年。本作品庫不包含原始資料，也沒有使用任何公司內部資料。
